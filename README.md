@@ -2,7 +2,7 @@
 
 <div align="center">
   
-# AI Engineer
+# Generative AI Engineer
 
 Building intelligent applications with LLMs, RAG, and Agentic AI.
 
